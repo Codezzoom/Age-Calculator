@@ -1,0 +1,86 @@
+ * {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   font-family: 'Poppins', sans-serif;
+ }
+
+ html,
+ body {
+   width: 100%;
+   height: 100%;
+   font-size: 62.5%;
+   /* 1rem = 10px */
+   background: linear-gradient(to right, #5529C1, #92AEF8);
+ }
+
+ .app {
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   height: 100vh;
+   margin: 0rem 12rem;
+ }
+
+ .title h1,
+ h2 {
+   font-size: 3.8rem;
+   font-weight: 700;
+ }
+
+ .heading {
+   color: #fff;
+ }
+
+ .sub-heading {
+   color: #FFF670;
+   margin-bottom: 2rem;
+ }
+
+ .input-container {
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   gap: 2rem;
+   background-color: #9F98E5;
+   padding: 2rem;
+   width: 40rem;
+   margin-bottom: 2rem;
+   border-radius: 0.8rem;
+   -webkit-border-radius: 0.8rem;
+   -moz-border-radius: 0.8rem;
+   -ms-border-radius: 0.8rem;
+   -o-border-radius: 0.8rem;
+ }
+
+ input[type="date"] {
+   flex: 1;
+   border: none;
+   width: 20rem;
+   height: 3.8rem;
+   border-radius: 0.4rem;
+   padding: 0rem 0.6rem;
+ }
+
+ .calculate-btn {
+   background-color: #FFF670;
+   border: none;
+   padding: 1.2rem 2.2rem;
+   font-size: 1rem;
+   cursor: pointer;
+   border-radius: 0.4rem;
+   -webkit-border-radius: 0.4rem;
+   -moz-border-radius: 0.4rem;
+   -ms-border-radius: 0.4rem;
+   -o-border-radius: 0.4rem;
+ }
+
+ .result {
+   color: #fff;
+   font-size: 1.2rem;
+   font-weight: 400;
+ }
+
+ .highlighted-result {
+   color: #FFF670;
+ }
